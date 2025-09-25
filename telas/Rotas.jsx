@@ -1,6 +1,11 @@
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import SplashScreens from "./SplashScreens";
 import Bulbassauro from "./Bulbassauro";
+import Squirtle from "./Squirtle";
+import Zubat from "./Zubat";
+import Charmander from "./Charmander";
+import Charmeleon from "./Charmeleon";
+import Sandslash from "./Sandslash";
 import Pokemons from "./Pokemons";
 
 const Stack = createNativeStackNavigator();
@@ -11,6 +16,11 @@ export default function Rotas(){
             <Stack.Screen name="SplashScreens" component={SplashScreens} options={{headerShown: false}}/>
             <Stack.Screen name="Pokemons" component={Pokemons} options={{headerShown: false}}/>
             <Stack.Screen name="Bulbassauro" component={Bulbassauro} />            
+            <Stack.Screen name="Squirtle" component={Squirtle} />            
+            <Stack.Screen name="Zubat" component={Zubat} />            
+            <Stack.Screen name="Charmander" component={Charmander} />            
+            <Stack.Screen name="Charmeleon" component={Charmeleon} />            
+            <Stack.Screen name="Sandslash" component={Sandslash} />            
         </Stack.Navigator>
     );
 }
