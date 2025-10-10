@@ -29,7 +29,7 @@ export default function Cadastro() {
       },
       body: JSON.stringify(novoJogo),
     })
-      .then(resposta => resposta.json()) // <- corrigido (precisa chamar a função)
+      .then(resposta => resposta.json())
       .then(dados => {
         alert('Jogo cadastrado com sucesso!');
         setNome('');
